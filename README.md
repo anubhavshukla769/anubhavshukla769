@@ -20,7 +20,7 @@
   <a href="mailto:anubhavshukla769@gmail.com">📧 Email</a> •
   <a href="https://www.linkedin.com/">💼 LinkedIn</a> •
   <a href="https://leetcode.com/u/anubhavshukla769/">🧩 LeetCode</a> •
-  <a href="https://github.com/anubhavshukla769">🐙 GitHub</a>
+  <a href="https://portfolio-anv-x.vercel.app">🐙 Portfolio</a>
 </p>
 
 </div>
